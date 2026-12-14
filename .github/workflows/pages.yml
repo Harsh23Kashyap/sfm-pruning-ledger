@@ -8,7 +8,7 @@ permissions:
   pages: write
   id-token: write
 concurrency:
-  group: pair-ledger-pages
+  group: sfm-pruning-ledger-pages
   cancel-in-progress: false
 jobs:
   publish:

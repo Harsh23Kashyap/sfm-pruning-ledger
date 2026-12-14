@@ -2,7 +2,7 @@
 
 A source-bound transactional pruning extension for the released Doppelgangers integration.
 
-**Application:** https://harsh23kashyap.github.io/pair-ledger/
+**Application:** https://harsh23kashyap.github.io/sfm-pruning-ledger/
 
 Cai et al.'s ICCV2023 Doppelgangers method filters visually misleading image pairs before structure-from-motion reconstruction. At upstream commit `b372942bd2ba05cbda7d251ecb36ceb2fb28c07c`, its database pruning function calls a deletion helper separately for `matches` and `two_view_geometries`. Each call commits separately and prints a SQLite exception rather than propagating it.
 
