@@ -1,0 +1,29 @@
+{
+  "faculty": "Noah Snavely",
+  "faculty_source": "https://www.cs.cornell.edu/~snavely/",
+  "identity": "Original294 surname/email clear; current queue no match. Current Cornell Tech CS professor official profile; no recruiting inference.",
+  "paper": "https://arxiv.org/abs/2309.02420v1",
+  "reading": "All1157layoutlines including supplement/references read in five bounded chunks. Notebook code inspected; output previews truncated and not claimed full reading.",
+  "upstream_commit": "b372942bd2ba05cbda7d251ecb36ceb2fb28c07c",
+  "files": {
+    "sources/doppelgangers-v1.pdf": {
+      "bytes": 22251082,
+      "sha256": "8652c602c8f34fde9ae9f3f55f8fd4379e203eb7441f18bf552494dc9e636318"
+    },
+    "sources/upstream/doppelgangers/utils/process_database.py": {
+      "bytes": 3499,
+      "sha256": "a66cdc10772d947590555c115fd5ed4b69c76de460ad9921737b7ab9bf06d966"
+    },
+    "sources/upstream/doppelgangers/utils/database.py": {
+      "bytes": 12462,
+      "sha256": "273c0da38b573fcbdf4bd524fd01e31bd17f446041803b1664b8612095c33637"
+    }
+  },
+  "not_run": [
+    "CUDA network",
+    "LoFTR",
+    "COLMAP reconstruction",
+    "No source accuracy reproduction"
+  ],
+  "dependency_preflight": "Global numpy available; scipy absent. Diagnostic isolates deletion helper, so scipy is not required."
+}

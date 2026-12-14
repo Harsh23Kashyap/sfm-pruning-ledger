@@ -1,0 +1,32 @@
+{
+  "fixtures": 6561,
+  "pairs": [
+    2147483649,
+    2147483650,
+    2147483651,
+    4294967297,
+    4294967298,
+    6442450945
+  ],
+  "by_fault": {
+    "none": {
+      "fixtures": 2187,
+      "baseline_cross_table_disagreements": 0,
+      "atomic_cross_table_disagreements": 0,
+      "atomic_reported_failures": 0
+    },
+    "matches": {
+      "fixtures": 2187,
+      "baseline_cross_table_disagreements": 1393,
+      "atomic_cross_table_disagreements": 0,
+      "atomic_reported_failures": 1393
+    },
+    "two_view_geometries": {
+      "fixtures": 2187,
+      "baseline_cross_table_disagreements": 1393,
+      "atomic_cross_table_disagreements": 0,
+      "atomic_reported_failures": 1393
+    }
+  },
+  "scope": "Authored SQLite deletion fault model; no classifier inference, COLMAP reconstruction or real failure incidence."
+}
